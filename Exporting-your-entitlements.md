@@ -21,7 +21,40 @@ https://github.com/andshrew/PlayStation-Entitlements/releases/latest
 `chmod +x psn-entitlements.sh`
 
 3. Run the script:  
-`./psn-entitlements.sh`
-<img width="859" height="563" alt="image" src="https://github.com/user-attachments/assets/cff80710-a7a7-4ca9-b177-764c4c7f27a0" />
+`./psn-entitlements.sh`<br><img width="859" height="563" alt="image" src="https://github.com/user-attachments/assets/cff80710-a7a7-4ca9-b177-764c4c7f27a0" />
+
+## PowerShell (Windows, Linux, MacOS)
+
+> The script is tested against Windows PowerShell (included with Windows) and PowerShell (available for download from https://github.com/PowerShell/PowerShell)
+
+1. Download the latest version of `psn-entitlements.ps1`:  
+https://github.com/andshrew/PlayStation-Entitlements/releases/latest
+
+2. Run `powershell.exe` (Windows PowerShell) or `pwsh` (PowerShell). Navigate to the folder where you downloaded the script.
+
+3. **_Windows Only_**  
+Most default configurations of PowerShell restrict running of scripts under Windows. You can enable the execution of all scripts for the current session by running command:  
+`Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process`
+
+4. Run the script:  
+`.\psn-entitlements.ps1`<br><img width="859" height="563" alt="image" src="https://github.com/user-attachments/assets/7d214155-3aef-4410-b504-d7c16ee502a4" />
+
+# Export Complete
+
+You should now have a file containing your entitlement data.  
+
+By default on Windows this will have been saved to your User Profile folder (eg. `C:\Users\username`), and on Linux/MacOS/Unix saved to your Home folder (eg. `/home/username`).
+
+You can view the contents in any Text Editor, or import in to software which supports parsing JSON data.  
+
+<img width="758" height="530" alt="image" src="https://github.com/user-attachments/assets/d2e7263c-5700-4f47-8eea-9dc87cb4e29e" />
+
+A simple HTML/JavaScript based parser is included in this repository. You can access a hosted version of it on GitHub pages:  
+https://andshrew.github.io/PlayStation-Entitlements
+
+Alternatively, download the latest version of `index.html`:  
+https://github.com/andshrew/PlayStation-Entitlements/releases/latest
+
+This file can be opened directly in your browser.  
 
 
