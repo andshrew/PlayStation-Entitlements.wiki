@@ -57,4 +57,6 @@ https://github.com/andshrew/PlayStation-Entitlements/releases/latest
 
 This file can be opened directly in your browser.  
 
+See [Viewing your entitlements](https://github.com/andshrew/PlayStation-Entitlements/wiki/Viewing-your-entitlements) for further details.
+
 
