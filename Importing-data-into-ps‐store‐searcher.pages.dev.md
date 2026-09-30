@@ -2,7 +2,7 @@
 
 The web site can now import the entitlement data that you have saved using the scripts in this repository, and in turn it will display a badge on search results indicating what content you own. You can also supply your own data if you format it correctly, see [bring your own data](#bring-your-own-data).  
 
-<img width="632" height="163" alt="image" src="https://github.com/user-attachments/assets/81fffb5d-46c4-4728-94bb-c25b73479db6" />
+<img alt="image" src="https://github.com/user-attachments/assets/81fffb5d-46c4-4728-94bb-c25b73479db6" />
 
 ***
 
