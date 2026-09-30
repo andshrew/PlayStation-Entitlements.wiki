@@ -27,31 +27,31 @@ Click `Save imported data in this browser for future sessions` if you want to sa
 
 Click `Import`. If the import is successful the dialog will update to display how many entitlements have been imported.  
 
-<img width="602" height="315" alt="image" src="https://github.com/user-attachments/assets/2968abda-9afa-4150-936e-d1954b69a186" />
+<img alt="image" src="https://github.com/user-attachments/assets/2968abda-9afa-4150-936e-d1954b69a186" />
 
 Click `Close`. Your data is now imported and an `Owned` or `Owned (Sub)` badge will be displayed against content in search results.
 
 The `Import` button now has a green outline to indicate that entitlement data is currently loaded:
 
-<img width="360" height="68" alt="image" src="https://github.com/user-attachments/assets/eb68605a-f57d-4a5c-baf4-a479c544b1ab" />
+<img alt="image" src="https://github.com/user-attachments/assets/eb68605a-f57d-4a5c-baf4-a479c544b1ab" />
 
 # Examples
 
 The badge can display in the main search results (matches on Product Id):  
 
-<img width="627" height="510" alt="image" src="https://github.com/user-attachments/assets/3e5ecdfc-d8a8-4486-be35-226f57819e3d" />
+<img alt="image" src="https://github.com/user-attachments/assets/3e5ecdfc-d8a8-4486-be35-226f57819e3d" />
 
 It will also display in the entitlements section of a products SKU (matches on Entitlement Id):
 
-<img width="963" height="418" alt="image" src="https://github.com/user-attachments/assets/af4748b8-82c7-4c47-8911-953a6f1fb2ab" />
+<img alt="image" src="https://github.com/user-attachments/assets/af4748b8-82c7-4c47-8911-953a6f1fb2ab" />
 
 If a product has Related Products then it will display there too (matches on Product Id):
 
-<img width="931" height="408" alt="image" src="https://github.com/user-attachments/assets/c617d376-a73a-4898-a83e-b863866081c1" />
+<img alt="image" src="https://github.com/user-attachments/assets/c617d376-a73a-4898-a83e-b863866081c1" />
 
 If something is 'owned' via subscription the badge will indicate this:
 
-<img width="630" height="153" alt="image" src="https://github.com/user-attachments/assets/fa20e09f-a319-46ca-9919-3dabd27de8bb" />
+<img alt="image" src="https://github.com/user-attachments/assets/fa20e09f-a319-46ca-9919-3dabd27de8bb" />
 
 At the moment it doesn't differentiate between the type of subscription (ie. a monthly PS+ Essential game or PS+ Extra Game Catalog game, or non-PS+ subscription such as EA Access). 
 
