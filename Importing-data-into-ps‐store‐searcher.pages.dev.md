@@ -7,7 +7,7 @@ The web site can now import the entitlement data that you have saved using the s
 ***
 
 # Data Processing and Storage
-Entitlement data loaded in to the web site is processed entirely within your browser; it will extract the Entitlement Id, SKU Id, Product Id and an indicator of whether or not the entitlement is tied to a subscription such as PS+ from the file that you load. This is then stored in memory for the duration of your session (ie. until you close the browser tab). You can optionally persist the imported data in your browsers local storage so that it can be automatically loaded each time you visit the web site.
+Entitlement data loaded in to the web site is processed entirely within your browser; it will extract from the file that you load the Entitlement Id, SKU Id, Product Id and an indicator of whether or not the entitlement is tied to a subscription such as PS+. This is then stored in memory for the duration of your session (ie. until you close the browser tab). You can optionally save the imported data in your browsers local storage so that it can be automatically loaded each time you visit the web site.
 
 # Usage
 
